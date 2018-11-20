@@ -15,5 +15,4 @@
     1. [triggering events based on location of viewer's phone relative to the origin](https://twitter.com/acwervo/status/941212685043081216)
     1. [Demo of transitioning between different sounds in AR](https://twitter.com/acwervo/status/935041498491396096)
     1. [Demo of ar.js marker generation (backup if we can't get GPS functioning)](https://aframe.io/blog/arjs/)
-    1. 
 1. Should we build this in pure [three.xr.js](https://github.com/mozilla/three.xr.js) or in [aframe-xr](https://github.com/mozilla/aframe-xr). A-Frame has lots of components and the like, but three.xr.js seems closer to pure js.
