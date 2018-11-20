@@ -24,3 +24,23 @@
     1. Talks about the problem of getting a user to download an app.
     1. AR on mobile - XR viewer on iOS and coming on Android in Chrome. Meta and Hololens on Windows. But all in beta.
 1. Should we build this in pure [three.xr.js](https://github.com/mozilla/three.xr.js) or in [aframe-xr](https://github.com/mozilla/aframe-xr)? A-Frame has lots of components and the like, but three.xr.js seems closer to pure js.
+1. Got this nugget from the A-Frame Slack:
+
+utopiah [Oct 16th at 10:18 AM]
+@blairmacintyre are aframe-xr and webxr-ios still active projects? I assume ARKit 2 from iOS 12 brings improvements but I'm wonder when it might become available on those platforms
+
+blairmacintyre [1 month ago]
+We are still using them, and I’m working on updates.
+
+blairmacintyre [1 month ago]
+However, my goal is to release a version of the WebXR Viewer that has a newer webxr.js embedded in it (see initial version at https://github.com/mozilla-mobile/webxr-ios-js ) that conforms to WebXR Device API.
+mozilla-mobile/webxr-ios-js
+
+blairmacintyre [1 month ago]
+The intent is that three.xr and aframe-xr go away:  once three and aframe support webxr, there’s no need for them.
+
+blairmacintyre [1 month ago]
+EXCEPT, there are some basic components in these systems that should be refactored out, since they will be useful on top of AFrame in AR.
+
+utopiah [1 month ago]
+ok thanks for the clarification including on the expected transition path
