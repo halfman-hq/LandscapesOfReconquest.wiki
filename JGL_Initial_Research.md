@@ -4,12 +4,16 @@
 1. [A-Frame XR](https://github.com/mozilla/aframe-xr) Mozilla's version of A-Frame with AR capabilities.
 1. [Halo labs thinking on using A-Frame XR](https://blog.halolabs.io/our-journey-from-a-vr-to-an-xr-editor-ada40305fa9) but this is being built for their [product](https://www.halolabs.io/). [More intial thoughts from them](https://blog.halolabs.io/building-ar-vr-with-javascript-and-html-97af4434bcf6). Jim - [they look like they've shutdown - but maybe they'll open source everything?](https://blog.halolabs.io/halo-labs-is-closing-heres-why-bbadaa10dfe)
 1. [Geolocation API documentation from Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
-1. Doing a search for geolocation, gps or location on the [A-Frame NPMjs component list](https://www.npmjs.com/search?q=aframe-component&page=1&ranking=optimal) yields no results, so going through manually. A list of possibly useful components is below:
+1. Doing a search for geolocation, gps or location on the [A-Frame NPMjs component list](https://www.npmjs.com/search?q=aframe-component&page=1&ranking=optimal) yields no results, so going through manually. A list of possibly useful things are below (searched back to [week 64](https://aframe.io/blog/awoa-64/)):
     1. [aframe-dialog-popup-component](https://github.com/editvr/aframe-dialog-popup-componen): Provides a component that constructs a toggle-able dialog with a title, description, image, and close button.
     1. [ngokevin's k-frame layout component](https://ngokevin.github.io/kframe/components/layout/): Position and layout child entities in 3D space for A-Frame.
 1. Going through the [A-Frame blog](https://aframe.io/blog/) for useful components and projects yields the following results:
     1. [Presentation about vue.js integration with a-frame](https://slides.com/stowball/intro-to-webxr/#/46)
     1. [Loading data from json](https://jgbarah.github.io/aframe-playground/data-04/)
-    1. [Presenation about developing in XR](https://www.youtube.com/watch?v=WWFbqhtrF0E)
+    1. [Presentation about developing in XR](https://www.youtube.com/watch?v=WWFbqhtrF0E)
     1. [Component to record Gifs](https://github.com/ngokevin/kframe/tree/master/components/camera-recorder) (useful for documentation and media).
+    1. [triggering events based on location of viewer's phone relative to the origin](https://twitter.com/acwervo/status/941212685043081216)
+    1. [Demo of transitioning between different sounds in AR](https://twitter.com/acwervo/status/935041498491396096)
+    1. [Demo of ar.js marker generation (backup if we can't get GPS functioning)](https://aframe.io/blog/arjs/)
     1. 
+1. Should we build this in pure [three.xr.js](https://github.com/mozilla/three.xr.js) or in [aframe-xr](https://github.com/mozilla/aframe-xr). A-Frame has lots of components and the like, but three.xr.js seems closer to pure js.
