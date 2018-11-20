@@ -10,3 +10,9 @@ https://1d10t.github.io/test/a-frame-dae-gmap-ground.html
 This thread seems to be where its all at
 https://github.com/jeromeetienne/AR.js/issues/190
 and with Jerome Etienne https://github.com/jeromeetienne
+
+Awe.js seems to be promising in this demo
+https://www.youtube.com/watch?v=OJHgBSRJNJY&feature=youtu.be
+Repo is here
+https://github.com/awe-media/awe.js
+It looks to be commercial though https://awe.media/#pricing which sort of defeats the point
