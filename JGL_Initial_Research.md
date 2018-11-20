@@ -2,5 +2,7 @@
 1. [ngokevin's React for A-Frame](https://github.com/ngokevin/aframe-react), he says he wouldn't recommend using it as React isn't performant in the way that VR/AR needs to be, as well as the wrong metaphor for A-Frames Entity Component System (ECS).
 1. [A-Frame XR](https://github.com/mozilla/aframe-xr) Mozilla's version of A-Frame with AR capabilities.
 1. [Halo labs thinking on using A-Frame XR](https://blog.halolabs.io/our-journey-from-a-vr-to-an-xr-editor-ada40305fa9) but this is being built for their [product](https://www.halolabs.io/). [More intial thoughts from them](https://blog.halolabs.io/building-ar-vr-with-javascript-and-html-97af4434bcf6).
-1. Doing a search for geolocation, gps or location on the [A-Frame NPMjs component list](https://www.npmjs.com/search?q=aframe-component&page=1&ranking=optimal) yields no results!
 1. [Geolocation API documentation from Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
+1. Doing a search for geolocation, gps or location on the [A-Frame NPMjs component list](https://www.npmjs.com/search?q=aframe-component&page=1&ranking=optimal) yields no results, so going through manually. A list of possibly useful components is below:
+    1. [aframe-dialog-popup-component](https://github.com/editvr/aframe-dialog-popup-componen): Provides a component that constructs a toggle-able dialog with a title, description, image, and close button.
+    1. [ngokevin's k-frame layout component](https://ngokevin.github.io/kframe/components/layout/): Position and layout child entities in 3D space for A-Frame.
