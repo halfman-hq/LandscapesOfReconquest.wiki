@@ -15,4 +15,12 @@
     1. [triggering events based on location of viewer's phone relative to the origin](https://twitter.com/acwervo/status/941212685043081216)
     1. [Demo of transitioning between different sounds in AR](https://twitter.com/acwervo/status/935041498491396096)
     1. [Demo of ar.js marker generation (backup if we can't get GPS functioning)](https://aframe.io/blog/arjs/)
-1. Should we build this in pure [three.xr.js](https://github.com/mozilla/three.xr.js) or in [aframe-xr](https://github.com/mozilla/aframe-xr). A-Frame has lots of components and the like, but three.xr.js seems closer to pure js.
+1. Watching [Casper Fabricius (Cimmerse): Building WebXR Applications in Practice](https://www.youtube.com/watch?v=WWFbqhtrF0E). Some notes:
+    1. A-Frame works well for static content - which is what we are doing. As js runs in a single thread on the browser. If you have to load things as you go, then you get lots of frame skips. Could do this on a web worker, but it's hacky.
+    1. They first used a-frame-ar / three.ar.js (from Google). Only works in special browsers that aren't on app stores.
+    1. Then Mozilla released XR viewer, which uses a-frame-xr and three.xr.js (from Mozilla). So they converted to that. Works on [https://muuce.com/](https://muuce.com/)
+    1. They teamed with Geenee to do image recognition in the browser, but again only in XR viewer.
+    1. Talks about the problem of only having access to the camera within Mobile Safari.
+    1. Talks about the problem of getting a user to download an app.
+    1. AR on mobile - XR viewer on iOS and coming on Android in Chrome. Meta and Hololens on Windows. But all in beta.
+1. Should we build this in pure [three.xr.js](https://github.com/mozilla/three.xr.js) or in [aframe-xr](https://github.com/mozilla/aframe-xr)? A-Frame has lots of components and the like, but three.xr.js seems closer to pure js.
