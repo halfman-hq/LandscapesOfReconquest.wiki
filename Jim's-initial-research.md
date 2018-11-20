@@ -1,0 +1,8 @@
+Couldn't find a whole lot that didn't rely on either a special browser or ARkit/core.
+
+This example seems to be be approaching what we're after and puts the rendered sphere at 0,0,0 which means that in theory your could put it somewhere else or calculate where to put it in view
+https://1d10t.github.io/test/phills-sphere.html
+I think it might be built with Kudan and Unity if I'm reading the thread right?
+
+However, this does put a map under you which seems to be leading in the right direction
+https://1d10t.github.io/test/a-frame-dae-gmap-ground.html
