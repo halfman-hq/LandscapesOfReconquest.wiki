@@ -1,3 +1,6 @@
 1. [Initial AR A-Frame project from Autonome](https://github.com/autonome/aframe-ar), years old now, with Geolocation disabled.
+1. [ngokevin's React for A-Frame](https://github.com/ngokevin/aframe-react), he says he wouldn't recommend using it as React isn't performant in the way that VR/AR needs to be, as well as the wrong metaphor for A-Frames Entity Component System (ECS).
 1. [A-Frame XR](https://github.com/mozilla/aframe-xr) Mozilla's version of A-Frame with AR capabilities.
-1. [Halo labs thinking on using A-Frame XR](https://blog.halolabs.io/our-journey-from-a-vr-to-an-xr-editor-ada40305fa9) but this is being built for their product. [More intial thoughts from them.](https://blog.halolabs.io/building-ar-vr-with-javascript-and-html-97af4434bcf6)
+1. [Halo labs thinking on using A-Frame XR](https://blog.halolabs.io/our-journey-from-a-vr-to-an-xr-editor-ada40305fa9) but this is being built for their [product](https://www.halolabs.io/). [More intial thoughts from them](https://blog.halolabs.io/building-ar-vr-with-javascript-and-html-97af4434bcf6).
+1. Doing a search for geolocation, gps or location on the [A-Frame NPMjs component list](https://www.npmjs.com/search?q=aframe-component&page=1&ranking=optimal) yields no results!
+1. [Geolocation API documentation from Mozilla](https://developer.mozilla.org/en-US/docs/Web/API/Geolocation_API).
