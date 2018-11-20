@@ -1,4 +1,4 @@
-1. [State of JS roundup on Front End Components](https://2018.stateofjs.com/front-end-frameworks/conclusion/)
+1. [State of JS roundup on Front End Components](https://2018.stateofjs.com/front-end-frameworks/conclusion/). Vue.js and React come out on top.
 1. [Initial AR A-Frame project from Autonome](https://github.com/autonome/aframe-ar), years old now, with Geolocation disabled.
 1. [ngokevin's React for A-Frame](https://github.com/ngokevin/aframe-react), he says he wouldn't recommend using it as React isn't performant in the way that VR/AR needs to be, as well as the wrong metaphor for A-Frames Entity Component System (ECS).
 1. [A-Frame XR](https://github.com/mozilla/aframe-xr) Mozilla's version of A-Frame with AR capabilities.
@@ -8,4 +8,8 @@
     1. [aframe-dialog-popup-component](https://github.com/editvr/aframe-dialog-popup-componen): Provides a component that constructs a toggle-able dialog with a title, description, image, and close button.
     1. [ngokevin's k-frame layout component](https://ngokevin.github.io/kframe/components/layout/): Position and layout child entities in 3D space for A-Frame.
 1. Going through the [A-Frame blog](https://aframe.io/blog/) for useful components and projects yields the following results:
+    1. [Presentation about vue.js integration with a-frame](https://slides.com/stowball/intro-to-webxr/#/46)
+    1. [Loading data from json](https://jgbarah.github.io/aframe-playground/data-04/)
+    1. [Presenation about developing in XR](https://www.youtube.com/watch?v=WWFbqhtrF0E)
+    1. [Component to record Gifs](https://github.com/ngokevin/kframe/tree/master/components/camera-recorder) (useful for documentation and media).
     1. 
