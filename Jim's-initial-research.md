@@ -6,3 +6,7 @@ I think it might be built with Kudan and Unity if I'm reading the thread right?
 
 However, this does put a map under you which seems to be leading in the right direction
 https://1d10t.github.io/test/a-frame-dae-gmap-ground.html
+
+This thread seems to be where its all at
+https://github.com/jeromeetienne/AR.js/issues/190
+and with Jerome Etienne https://github.com/jeromeetienne
